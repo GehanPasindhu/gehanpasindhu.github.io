@@ -37,8 +37,10 @@
     "chips": [
       "react-js",
       "node-js",
-      "real-time-data",
-      "aws"
+      "postgresql",
+      "supabase",
+      "railway",
+      "real-time-data"
     ],
     "links": []
   },
@@ -54,6 +56,8 @@
     "chips": [
       "react-js",
       "node-js",
+      "postgresql",
+      "railway",
       "real-time-data"
     ],
     "links": []
@@ -175,6 +179,23 @@
   },
   {
     "feature": false,
+    "tags": "web ml",
+    "kind": "Data analytics",
+    "title": "Consumer insights and campaign analytics platform",
+    "for": "Eventistry client work for a global beverage brand and leading FMCG brands",
+    "summary": "Brand launches need to know what consumers think before the campaign is designed. I built a survey-based platform from the marketing team’s requirements, with survey flows for data collection and detailed per-campaign dashboard breakdowns the team used to plan product launches and brand campaigns. It ran across {{campaigns}} campaigns with {{respondents}} respondents.",
+    "features": [],
+    "facts": [],
+    "chips": [
+      "survey-design",
+      "data-collection",
+      "dashboards",
+      "data-visualisation"
+    ],
+    "links": []
+  },
+  {
+    "feature": false,
     "tags": "web",
     "kind": "Personal project",
     "title": "Earth’s Pulse: live earthquake tracker",
@@ -216,22 +237,5 @@
         "label": "Kaggle profile"
       }
     ]
-  },
-  {
-    "feature": false,
-    "tags": "web ml",
-    "kind": "Data analytics",
-    "title": "Consumer insights and campaign analytics platform",
-    "for": "Eventistry client work for a global beverage brand and leading FMCG brands",
-    "summary": "Brand launches need to know what consumers think before the campaign is designed. I built a survey-based platform from the marketing team’s requirements, with survey flows for data collection and detailed per-campaign dashboard breakdowns the team used to plan product launches and brand campaigns. It ran across {{campaigns}} campaigns with {{respondents}} respondents.",
-    "features": [],
-    "facts": [],
-    "chips": [
-      "survey-design",
-      "data-collection",
-      "dashboards",
-      "data-visualisation"
-    ],
-    "links": []
   }
 ]

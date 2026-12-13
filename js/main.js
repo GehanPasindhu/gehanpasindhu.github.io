@@ -155,4 +155,5 @@
     var done = function () { var c = $('#copied'); if (c) { c.classList.add('show'); setTimeout(function () { c.classList.remove('show'); }, 1800); } };
     if (navigator.clipboard) navigator.clipboard.writeText('pasindhu97@gmail.com').then(done, function () {});
   });
+
 })();

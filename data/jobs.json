@@ -18,6 +18,9 @@
       "react-native",
       "next-js",
       "node-js",
+      "postgresql",
+      "supabase",
+      "railway",
       "aws",
       "data-analytics"
     ]

@@ -33,6 +33,7 @@
     "items": [
       "mongodb",
       "postgresql",
+      "supabase",
       "mariadb",
       "firebase"
     ]
@@ -40,6 +41,7 @@
   {
     "group": "Cloud &amp; DevOps",
     "items": [
+      "railway",
       "aws",
       "docker",
       "git",

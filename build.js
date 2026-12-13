@@ -62,32 +62,30 @@ ${j.highlights.map((h) => `              <li>${h}</li>`).join('\n')}
         </div>
       </article>`;
 
-const Project = (p) => `<article class="card${p.feature ? ' feature' : ''}" data-tags="${p.tags}">
-        <span class="kind">${p.kind}</span>
-        <h3>${p.title}</h3>
-        <div class="for">${p.for}</div>
-        <p>${p.summary}</p>${
-  p.features.length
+const Project = (p) => {
+  const features = p.features.length
     ? `
         <div class="ftr">
 ${p.features.map((f) => `          <div><strong>${f.name}</strong><span>${f.text}</span></div>`).join('\n')}
         </div>`
-    : ''
-}${
-  p.facts.length
+    : '';
+  const facts = p.facts.length
     ? `
         <div class="facts">
 ${p.facts.map((f) => `          <div><b>${f.value}</b>${f.text}</div>`).join('\n')}
         </div>`
-    : ''
-}${p.chips.length ? `\n        ${Chips(p.chips)}` : ''}${
-  p.links.length === 1
-    ? `\n        <div class="links">${ExternalLink(p.links[0])}</div>`
-    : p.links.length
-      ? `\n        <div class="links">\n${p.links.map((l) => `          ${ExternalLink(l)}`).join('\n')}\n        </div>`
-      : ''
-}
+    : '';
+  const chips = p.chips.length ? `\n        ${Chips(p.chips)}` : '';
+  const links = p.links.length
+    ? `\n        <div class="links">${p.links.map(ExternalLink).join('')}</div>`
+    : '';
+  return `<article class="card${p.feature ? ' feature' : ''}" data-tags="${p.tags}">
+        <span class="kind">${p.kind}</span>
+        <h3>${p.title}</h3>
+        <div class="for">${p.for}</div>
+        <p>${p.summary}</p>${features}${facts}${chips}${links}
       </article>`;
+};
 
 const SkillRow = ({ group, items }) =>
   `<dt>${group}</dt><dd>${items.map(Chip).join('')}</dd>`;
