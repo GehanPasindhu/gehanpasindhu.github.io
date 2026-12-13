@@ -1,0 +1,64 @@
+[
+  {
+    "when": "June 2023 – now",
+    "title": "Senior Software Engineer &amp; Tech Lead",
+    "org": "Eventistry, 87.agency",
+    "summary": "I lead full-stack and mobile development for sports and event platforms across the Eventistry group, including Key Sports Network. I drive Agile delivery, mentor junior engineers, and work alongside {{teamSize}} member broadcast production teams during live events.",
+    "highlights": [
+      "Real-time broadcast automation for auction lineups, live auction updates, and live scoring across full league coverage, up to {{broadcastDays}} broadcast days per league",
+      "Designed, built, and ran the live scoring dashboard for the Asia Rugby Emirates Men’s U19 Championship 2026, where KSN was the broadcast partner: operators mark tries and penalties and the score feeds broadcast graphics",
+      "Broadcast automation and live analytics views for the NextXV rugby tournament",
+      "Sole developer of the official SLPL and CPL league apps, from design through App Store and Google Play release, with {{downloads}} combined downloads",
+      "Built KSN Intelligence, a multi-sport analytics platform for every league KSN broadcasts, launched with the Next XV Rugby League",
+      "Survey-based consumer insights platform with per-campaign dashboards, used to shape brand launches for a global beverage brand and leading FMCG brands across {{campaigns}} campaigns ({{respondents}} respondents)",
+      "Custom client websites"
+    ],
+    "chips": [
+      "react-js",
+      "react-native",
+      "next-js",
+      "node-js",
+      "aws",
+      "data-analytics"
+    ]
+  },
+  {
+    "when": "May 2022 – June 2023",
+    "title": "Software Engineer, Frontend",
+    "org": "Baryon SE, Sweden",
+    "summary": "Built and maintained the frontend of a CE-certified Laboratory Information Management System (LIMS) under GLP/GMP frameworks. Also served as Scrum Master.",
+    "highlights": [],
+    "chips": [
+      "react-js",
+      "regulated-software",
+      "scrum"
+    ]
+  },
+  {
+    "when": "Nov 2020 – July 2021",
+    "title": "Business Development Executive, E-Commerce",
+    "org": "Royal Lanka Agencies",
+    "summary": "Built and launched the finebrandz.lk e-commerce store on Shopify, and drove customer engagement through social media.",
+    "highlights": [],
+    "chips": [
+      "shopify",
+      "e-commerce"
+    ]
+  },
+  {
+    "when": "Jan 2018 – now",
+    "title": "Co-Founder (Part-time)",
+    "org": "Izocele",
+    "summary": "Run client projects alongside full-time roles: lead frontend development and technical strategy, and deliver client websites and software projects.",
+    "highlights": [],
+    "chips": []
+  },
+  {
+    "when": "Aug 2017 – Dec 2019",
+    "title": "Insurance Consultant",
+    "org": "Arpico Insurance PLC",
+    "summary": "Received the NAFLIA award and ranked among the top 3 agents, managing 50+ clients.",
+    "highlights": [],
+    "chips": []
+  }
+]

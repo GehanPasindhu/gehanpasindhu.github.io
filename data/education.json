@@ -1,0 +1,26 @@
+{
+  "education": [
+    {
+      "left": "<b>MSc Data Science (Merit)</b><br>Cardiff Metropolitan University, UK",
+      "right": "2024"
+    },
+    {
+      "left": "<b>BEng Software Engineering</b><br>Second Upper, GPA 3.53<br>IIC University of Technology",
+      "right": "2021"
+    },
+    {
+      "left": "<b>Graduate Diploma in Software Engineering</b><br>SCQF Level 9, Java Institute",
+      "right": "2021"
+    }
+  ],
+  "languages": [
+    {
+      "left": "<b>English</b>",
+      "right": "Professional"
+    },
+    {
+      "left": "<b>Sinhala</b>",
+      "right": "Native"
+    }
+  ]
+}

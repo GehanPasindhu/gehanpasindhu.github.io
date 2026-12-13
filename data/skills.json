@@ -1,0 +1,81 @@
+[
+  {
+    "group": "Languages",
+    "items": [
+      "javascript",
+      "typescript",
+      "python",
+      "php",
+      "sql"
+    ]
+  },
+  {
+    "group": "Frontend &amp; mobile",
+    "items": [
+      "react-js",
+      "react-native",
+      "next-js",
+      "astro",
+      "wordpress",
+      "shopify"
+    ]
+  },
+  {
+    "group": "Backend",
+    "items": [
+      "node-js",
+      "nestjs",
+      "express"
+    ]
+  },
+  {
+    "group": "Databases",
+    "items": [
+      "mongodb",
+      "postgresql",
+      "mariadb",
+      "firebase"
+    ]
+  },
+  {
+    "group": "Cloud &amp; DevOps",
+    "items": [
+      "aws",
+      "docker",
+      "git",
+      "app-store-releases"
+    ]
+  },
+  {
+    "group": "Data analysis",
+    "items": [
+      "pandas",
+      "numpy",
+      "matplotlib",
+      "seaborn",
+      "jupyter",
+      "excel",
+      "dashboards"
+    ]
+  },
+  {
+    "group": "Machine learning",
+    "items": [
+      "tensorflow",
+      "keras",
+      "tensorflow-js",
+      "pytorch",
+      "scikit-learn",
+      "opencv",
+      "cnns"
+    ]
+  },
+  {
+    "group": "Leadership",
+    "items": [
+      "agile-scrum",
+      "tech-leadership",
+      "mentoring"
+    ]
+  }
+]

@@ -1,0 +1,237 @@
+[
+  {
+    "feature": true,
+    "tags": "broadcast",
+    "kind": "Broadcast",
+    "title": "Real-time sports broadcast automation",
+    "for": "Key Sports Network, an Eventistry group company",
+    "summary": "Live production runs on tight timing. Lineups, auction bids, and scores need to reach the screen the moment they change, across long multi-day events, without slowing the crew down. I built the systems that push that data straight to on-air graphics.",
+    "features": [
+      {
+        "name": "Auction automation",
+        "text": "Lineups and live bid updates during player auctions"
+      },
+      {
+        "name": "Live scoring",
+        "text": "Scores synced to broadcast graphics as matches progress"
+      },
+      {
+        "name": "Live analytics",
+        "text": "Real-time match analytics views for NextXV rugby"
+      }
+    ],
+    "facts": [
+      {
+        "value": "{{broadcastDays}} days",
+        "text": "of live coverage per league, including auctions"
+      },
+      {
+        "value": "{{teamSize}}",
+        "text": "member production teams worked alongside"
+      },
+      {
+        "value": "3 sports",
+        "text": "padel, pickleball, and rugby"
+      }
+    ],
+    "chips": [
+      "react-js",
+      "node-js",
+      "real-time-data",
+      "aws"
+    ],
+    "links": []
+  },
+  {
+    "feature": false,
+    "tags": "broadcast",
+    "kind": "Broadcast",
+    "title": "Asia Rugby Men’s U19 Championship: live scoring dashboard",
+    "for": "Key Sports Network, broadcast partner of the Asia Rugby Emirates Men’s U19 Championship 2026",
+    "summary": "Rugby scores change in several ways during a match, and the broadcast has to show each one the moment it happens. I designed, built, and ran a purpose-made scoring dashboard where operators mark tries, penalties, and other scoring events live, and the score feeds straight into the on-air graphics for the three-matchday championship.",
+    "features": [],
+    "facts": [],
+    "chips": [
+      "react-js",
+      "node-js",
+      "real-time-data"
+    ],
+    "links": []
+  },
+  {
+    "feature": true,
+    "tags": "web ml",
+    "kind": "Sports analytics",
+    "title": "KSN Intelligence",
+    "for": "Multi-sport analytics for every league Key Sports Network broadcasts",
+    "summary": "Broadcast data usually disappears once the match is off air. KSN Intelligence keeps it: for every league where KSN is the broadcast owner, match events are captured and rolled up into analytics for coaches, analysts, and fans. Each league gets its own PIN-protected workspace. It launched with the Next XV Rugby League, and more sports join as KSN brings them on air.",
+    "features": [
+      {
+        "name": "Match centre",
+        "text": "Scoreboards, play-by-play timelines, and the full fixture archive"
+      },
+      {
+        "name": "Team analytics",
+        "text": "Form, possession, discipline, momentum, and live scoring replay"
+      },
+      {
+        "name": "Player scout",
+        "text": "Top performers, player profiles, and season dream teams"
+      }
+    ],
+    "facts": [
+      {
+        "value": "Multi-sport",
+        "text": "built for every league KSN broadcasts"
+      },
+      {
+        "value": "1 workspace",
+        "text": "per league, each behind its own PIN"
+      },
+      {
+        "value": "Next XV",
+        "text": "launch league: 8 matches, 4 teams, 45+ players"
+      }
+    ],
+    "chips": [
+      "data-analytics",
+      "dashboards",
+      "data-visualisation",
+      "real-time-data"
+    ],
+    "links": [
+      "ksn-intelligence"
+    ]
+  },
+  {
+    "feature": true,
+    "tags": "mobile",
+    "kind": "Mobile",
+    "title": "CPL app",
+    "for": "Ceylon Pickleball League, official app",
+    "summary": "Fans want every point the moment it happens, not after the match. CPL is the official app for Sri Lanka’s first major franchise-based pickleball league, run by Eventistry Sports and Colombo Pickle Club. It put live scores, standings, and the playoff bracket in fans’ pockets through the three-day league, and gave them ways to take part. {{soleDev}}.",
+    "features": [
+      {
+        "name": "Live match centre",
+        "text": "Real-time set-by-set scoring, serve tracking, and live courts on the home screen"
+      },
+      {
+        "name": "Standings and playoffs",
+        "text": "Group tables, a live playoff bracket, and placement matches, updated automatically"
+      },
+      {
+        "name": "Fan engagement",
+        "text": "MVP voting, fan polls, fantasy teams, and push alerts for results"
+      }
+    ],
+    "facts": [
+      {
+        "value": "811 fans",
+        "text": "signed up, 81% active during league week"
+      },
+      {
+        "value": "67% voted",
+        "text": "for MVP, with 543 votes cast"
+      },
+      {
+        "value": "No. 4",
+        "text": "in Sports on the Sri Lanka App Store"
+      },
+      {
+        "value": "{{cplDownloads}}",
+        "text": "downloads across the App Store and Google Play"
+      }
+    ],
+    "chips": [
+      "react-native",
+      "ios",
+      "android",
+      "real-time-data",
+      "push-notifications"
+    ],
+    "links": [
+      "cpl-app-store",
+      "cpl-google-play"
+    ]
+  },
+  {
+    "feature": false,
+    "tags": "mobile",
+    "kind": "Mobile",
+    "title": "SLPL app",
+    "for": "Sri Lanka Padel League, official app",
+    "summary": "Live scoring, standings, playoff brackets, fan polls, and push notifications for players and fans. {{soleDev}}, reaching {{slplDownloads}} downloads across both stores.",
+    "features": [],
+    "facts": [],
+    "chips": [
+      "react-native",
+      "ios",
+      "android"
+    ],
+    "links": [
+      "slpl-app-store",
+      "slpl-google-play"
+    ]
+  },
+  {
+    "feature": false,
+    "tags": "web",
+    "kind": "Personal project",
+    "title": "Earth’s Pulse: live earthquake tracker",
+    "for": "Real-time global seismic map, built and launched on my own",
+    "summary": "Earthquake data is public, but hard to read at a glance. Earth’s Pulse turns the live feed into a world map with seismic wave markers and intensity heatmaps. You can filter by time range, from the past hour to a custom date range, and by magnitude band, check a summary dashboard and a list of recent earthquakes, and set area-of-interest alerts with push notifications.",
+    "features": [],
+    "facts": [],
+    "chips": [
+      "real-time-data",
+      "maps-and-heatmaps",
+      "data-visualisation",
+      "push-notifications",
+      "netlify"
+    ],
+    "links": [
+      "earths-pulse"
+    ]
+  },
+  {
+    "feature": false,
+    "tags": "ml",
+    "kind": "Data science",
+    "title": "Skin cancer diagnosis system with CNN image classification",
+    "for": "MSc Data Science dissertation, Cardiff Metropolitan University, 2023",
+    "summary": "An end-to-end system that classifies dermoscopic images from the HAM10000 dataset (10,015 images) into 7 lesion types. I handled class imbalance with undersampling and image augmentation, trained a 13-layer CNN in TensorFlow/Keras, and evaluated it with a confusion matrix and per-class precision, recall, and F1, reaching 97% test accuracy on a class-balanced subset. The model was converted to TensorFlow.js and served in a serverless web app that returns the top-3 predicted lesion types.",
+    "features": [],
+    "facts": [],
+    "chips": [
+      "python",
+      "tensorflow-keras",
+      "tensorflow-js",
+      "scikit-learn",
+      "pandas",
+      "computer-vision"
+    ],
+    "links": [
+      {
+        "ref": "kaggle",
+        "label": "Kaggle profile"
+      }
+    ]
+  },
+  {
+    "feature": false,
+    "tags": "web ml",
+    "kind": "Data analytics",
+    "title": "Consumer insights and campaign analytics platform",
+    "for": "Eventistry client work for a global beverage brand and leading FMCG brands",
+    "summary": "Brand launches need to know what consumers think before the campaign is designed. I built a survey-based platform from the marketing team’s requirements, with survey flows for data collection and detailed per-campaign dashboard breakdowns the team used to plan product launches and brand campaigns. It ran across {{campaigns}} campaigns with {{respondents}} respondents.",
+    "features": [],
+    "facts": [],
+    "chips": [
+      "survey-design",
+      "data-collection",
+      "dashboards",
+      "data-visualisation"
+    ],
+    "links": []
+  }
+]

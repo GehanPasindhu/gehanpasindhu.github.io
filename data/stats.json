@@ -1,0 +1,22 @@
+[
+  {
+    "attrs": "data-count=\"8\"",
+    "value": "8+",
+    "label": "years building software"
+  },
+  {
+    "attrs": "data-count=\"{{broadcastDays}}\"",
+    "value": "{{broadcastDays}}",
+    "label": "broadcast days per league"
+  },
+  {
+    "attrs": "data-count=\"2\"",
+    "value": "2",
+    "label": "official league apps built and shipped"
+  },
+  {
+    "attrs": "data-count=\"{{downloadsCount}}\" data-suffix=\"+\"",
+    "value": "{{downloads}}",
+    "label": "league app downloads"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "linkedin": {
+    "href": "https://www.linkedin.com/in/gehanpasindhu/",
+    "label": "LinkedIn"
+  },
+  "github": {
+    "href": "https://github.com/GehanPasindhu",
+    "label": "GitHub"
+  },
+  "kaggle": {
+    "href": "https://www.kaggle.com/gpasindhu",
+    "label": "Kaggle"
+  },
+  "ksn-intelligence": {
+    "href": "https://intel.ksnlive.com/",
+    "label": "Visit KSN Intelligence"
+  },
+  "cpl-app-store": {
+    "href": "https://apps.apple.com/lk/app/ceylon-pickle-league/id6802245070",
+    "label": "App Store"
+  },
+  "cpl-google-play": {
+    "href": "https://play.google.com/store/apps/details?id=com.ceylonpickleleague.cpl",
+    "label": "Google Play"
+  },
+  "slpl-app-store": {
+    "href": "https://apps.apple.com/lk/app/slpl/id6759237550",
+    "label": "App Store"
+  },
+  "slpl-google-play": {
+    "href": "https://play.google.com/store/apps/details?id=com.eventistry.slpl",
+    "label": "Google Play"
+  },
+  "earths-pulse": {
+    "href": "https://earthspulse.netlify.app/",
+    "label": "Visit Earth’s Pulse"
+  }
+}
