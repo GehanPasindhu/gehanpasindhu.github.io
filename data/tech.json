@@ -54,5 +54,15 @@
   "tech-leadership": "Tech leadership",
   "mentoring": "Mentoring",
   "supabase": "Supabase",
-  "railway": "Railway"
+  "railway": "Railway",
+  "woocommerce": "WooCommerce",
+  "magento": "Magento",
+  "stripe": "Stripe",
+  "payhere": "PayHere",
+  "webxpay": "WebXPay",
+  "onepay": "Onepay",
+  "rest-apis": "REST APIs",
+  "github-deployments": "GitHub deployments",
+  "admin-backends": "Admin backends",
+  "full-stack": "Full stack"
 }

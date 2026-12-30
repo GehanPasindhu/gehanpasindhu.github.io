@@ -16,8 +16,19 @@
       "react-native",
       "next-js",
       "astro",
-      "wordpress",
-      "shopify"
+      "wordpress"
+    ]
+  },
+  {
+    "group": "E-commerce",
+    "items": [
+      "woocommerce",
+      "magento",
+      "shopify",
+      "stripe",
+      "payhere",
+      "webxpay",
+      "onepay"
     ]
   },
   {
@@ -25,7 +36,8 @@
     "items": [
       "node-js",
       "nestjs",
-      "express"
+      "express",
+      "rest-apis"
     ]
   },
   {
@@ -45,7 +57,8 @@
       "aws",
       "docker",
       "git",
-      "app-store-releases"
+      "app-store-releases",
+      "github-deployments"
     ]
   },
   {

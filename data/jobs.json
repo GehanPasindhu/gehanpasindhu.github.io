@@ -11,7 +11,8 @@
       "Sole developer of the official SLPL and CPL league apps, from design through App Store and Google Play release, with {{downloads}} combined downloads",
       "Built KSN Intelligence, a multi-sport analytics platform for every league KSN broadcasts, launched with the Next XV Rugby League",
       "Survey-based consumer insights platform with per-campaign dashboards, used to shape brand launches for a global beverage brand and leading FMCG brands across {{campaigns}} campaigns ({{respondents}} respondents)",
-      "Custom client websites"
+      "Client marketing dashboards using Facebook’s Graph API",
+      "Automated deployments from GitHub to AWS, Railway, Supabase, and Netlify"
     ],
     "chips": [
       "react-js",
@@ -52,9 +53,12 @@
     "when": "Jan 2018 – now",
     "title": "Co-Founder (Part-time)",
     "org": "Izocele",
-    "summary": "Run client projects alongside full-time roles: lead frontend development and technical strategy, and deliver client websites and software projects.",
+    "summary": "Run client projects alongside full-time roles: lead development and technical strategy, and build client websites and online stores, including WooCommerce sites.",
     "highlights": [],
-    "chips": []
+    "chips": [
+      "woocommerce",
+      "e-commerce"
+    ]
   },
   {
     "when": "Aug 2017 – Dec 2019",

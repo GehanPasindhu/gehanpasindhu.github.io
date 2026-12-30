@@ -34,5 +34,21 @@
   "earths-pulse": {
     "href": "https://earthspulse.netlify.app/",
     "label": "Visit Earth’s Pulse"
+  },
+  "fancyfoods": {
+    "href": "https://fancyfoods.mv/",
+    "label": "fancyfoods.mv"
+  },
+  "dotsbayhouse": {
+    "href": "https://dotsbayhouse.com/",
+    "label": "dotsbayhouse.com"
+  },
+  "cinnamon": {
+    "href": "https://cinnamongardensrealty.com/",
+    "label": "cinnamongardensrealty.com"
+  },
+  "inseeks": {
+    "href": "https://inseeks.com/",
+    "label": "inseeks.com"
   }
 }

@@ -45,6 +45,44 @@
     "links": []
   },
   {
+    "feature": true,
+    "tags": "ecommerce web",
+    "kind": "E-commerce",
+    "title": "Online stores on WooCommerce, Magento, and Shopify",
+    "for": "Client projects, plus a store launched for Royal Lanka Agencies",
+    "summary": "Every store sells differently, so an off-the-shelf theme only goes so far. I build and customize online stores with theme changes, custom code, and payment gateway integrations.",
+    "features": [
+      {
+        "name": "Magento: custom product design",
+        "text": "Customers log in and design their own t-shirts and mugs, and the shop receives the final design"
+      },
+      {
+        "name": "WooCommerce: client sites",
+        "text": "Including fancyfoods.mv, an online grocery store in the Maldives, and dotsbayhouse.com, a hospitality website"
+      },
+      {
+        "name": "Shopify: finebrandz.lk",
+        "text": "Built and launched the store"
+      }
+    ],
+    "facts": [],
+    "chips": [
+      "woocommerce",
+      "magento",
+      "shopify",
+      "wordpress",
+      "php",
+      "stripe",
+      "payhere",
+      "webxpay",
+      "onepay"
+    ],
+    "links": [
+      "fancyfoods",
+      "dotsbayhouse"
+    ]
+  },
+  {
     "feature": false,
     "tags": "broadcast",
     "kind": "Broadcast",
@@ -175,6 +213,24 @@
     "links": [
       "slpl-app-store",
       "slpl-google-play"
+    ]
+  },
+  {
+    "feature": false,
+    "tags": "web",
+    "kind": "Client platforms",
+    "title": "Real estate marketplace and job board",
+    "for": "cinnamongardensrealty.com and inseeks.com",
+    "summary": "Two full platforms, each developed together with the custom admin backend used to manage it.",
+    "features": [],
+    "facts": [],
+    "chips": [
+      "full-stack",
+      "admin-backends"
+    ],
+    "links": [
+      "cinnamon",
+      "inseeks"
     ]
   },
   {
